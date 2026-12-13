@@ -893,7 +893,7 @@ export default function App() {
       sound.playCompanionSkill();
       if (comp.id === 'cp_nangong') {
         effectiveAtk = Math.round(effectiveAtk * 1.5);
-        compMsg = `【道侶連攜】南宮婉聯袂祭出【青元霜刃連攜斬】，青芒如瀑，攻擊力狂增 50%！`;
+        compMsg = `【道侶連攜】蘇凝霜聯袂祭出【凝霜劍刃連攜斬】，青芒如瀑，攻擊力狂增 50%！`;
       } else if (comp.id === 'cp_yanruyan') {
         effectiveAtk = Math.round(effectiveAtk * 1.6);
         compMsg = `【道侶連攜】燕如嫣煞氣貫霄【幽冥噬血絕滅刺】，削弱神煞魔甲，引發致命暴擊！`;
@@ -903,7 +903,7 @@ export default function App() {
       } else if (comp.id === 'cp_yinyue') {
         effectiveAtk = Math.round(effectiveAtk * 1.3);
         effectiveDef = Math.round(effectiveDef * 1.3);
-        compMsg = `【道侶連攜】銀月展開【天狐惑心靈甲】，攻防一體，全真威能澎湃！`;
+        compMsg = `【道侶連攜】雪靈展開【天狐惑心靈甲】，攻防一體，全真威能澎湃！`;
       }
     }
 
@@ -1293,7 +1293,7 @@ export default function App() {
       sound.playCompanionSkill();
       if (comp.id === 'cp_nangong') {
         effectiveAtk += Math.round(effectiveAtk * (comp.battleSkillValue / 100));
-        companionSynergyDesc = `【道侶連攜】南宮婉祭出【青元霜刃連攜斬】，青芒如瀑，攻擊力狂增 120%！`;
+        companionSynergyDesc = `【道侶連攜】蘇凝霜祭出【凝霜劍刃連攜斬】，青芒如瀑，攻擊力狂增 120%！`;
       } else if (comp.id === 'cp_ziling') {
         player.hpCurrent = Math.min(player.hpMax, player.hpCurrent + comp.battleSkillValue);
         demonChange = Math.max(0, demonChange - 15);
@@ -1302,7 +1302,7 @@ export default function App() {
         effectiveAtk = Math.round(effectiveAtk * 1.45);
         companionSynergyDesc = `【道侶連攜】燕如嫣煞氣貫霄【幽冥噬血絕滅刺】，削弱敵甲，必中致命暴擊！`;
       } else if (comp.id === 'cp_yinyue') {
-        companionSynergyDesc = `【道侶連攜】銀月展開【天狐惑心靈甲】，迷惑妖獸心智，化解反噬！`;
+        companionSynergyDesc = `【道侶連攜】雪靈展開【天狐惑心靈甲】，迷惑妖獸心智，化解反噬！`;
       }
     }
 
@@ -1492,7 +1492,7 @@ export default function App() {
         if (nextComps.cp_yinyue) {
           nextComps.cp_yinyue = { ...nextComps.cp_yinyue, unlocked: true, favor: 80 };
         }
-        addLog('【天狐伴身】天狐仙姬【銀月】化作一縷銀光入住你的識海，嬌笑著承諾與恩公永結同心！', 'companion');
+        addLog('【天狐伴身】天狐仙姬【雪靈】化作一縷銀光入住你的識海，嬌笑著承諾與恩公永結同心！', 'companion');
       } else if (actionId === 'companion_yinyue_decline') {
         addLog('人妖殊途，你謝絕白狐化身，合十別過。', 'world');
       }

@@ -5,7 +5,7 @@ const SAVE_KEY = 'xiuzhen_mud_save_v1';
 
 export const INITIAL_PLAYER: PlayerState = {
   version: 3,
-  name: "韓立",
+  name: "沈青川",
   
   realmIdx: 0,
   realmSubLevel: 1,

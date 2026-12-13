@@ -22,7 +22,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
   const [importCode, setImportCode] = useState<string>('');
   const [copied, setCopied] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string>('');
-  const [nameInput, setNameInput] = useState<string>(player.name || '韓立');
+  const [nameInput, setNameInput] = useState<string>(player.name || '沈青川');
 
   if (!isOpen) return null;
 

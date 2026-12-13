@@ -57,7 +57,7 @@ export const HeaderStats: React.FC<HeaderStatsProps> = ({
       <div className="flex flex-wrap items-center justify-between gap-3 mb-2.5">
         <div className="flex items-center gap-2">
           <span className="font-serif text-lg md:text-xl font-bold tracking-widest text-[#e2b755] drop-shadow-sm">
-            凡人修真傳
+            布衣修真錄
           </span>
           <span className="hidden sm:inline text-xs text-[#7e889b] border border-[#2e3440] px-2 py-0.5 rounded">
             致敬經典文字放置MUD

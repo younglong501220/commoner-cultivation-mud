@@ -462,7 +462,7 @@ export const HegemonyStatsView: React.FC<HegemonyStatsViewProps> = ({ player, on
             <span>仙盟爭霸戰略備忘錄</span>
           </div>
           <p className="text-[11px] text-[#8694a8] leading-relaxed">
-            道友勝率已達 <b className="text-amber-300 font-mono">{overallWinRate}%</b>。出征爭霸前，建議攜帶合體連攜道侶（如南宮婉增傷或燕如嫣致命暴擊），並研習仙盟心法【萬道歸一戰陣典】與【乾坤同氣化神訣】，可大幅化解神煞魔甲，確保奪下高階天脈天池！
+            道友勝率已達 <b className="text-amber-300 font-mono">{overallWinRate}%</b>。出征爭霸前，建議攜帶合體連攜道侶（如蘇凝霜增傷或燕如嫣致命暴擊），並研習仙盟心法【萬道歸一戰陣典】與【乾坤同氣化神訣】，可大幅化解神煞魔甲，確保奪下高階天脈天池！
           </p>
         </div>
       </div>

@@ -144,7 +144,7 @@ export const CompanionCompendiumView: React.FC<CompanionCompendiumViewProps> = (
               <Swords className="w-3.5 h-3.5 text-cyan-400" />
               <span>劍道攻伐流</span>
             </div>
-            <div className="text-[11px] text-amber-300/90 font-medium">代表道侶：南宮婉</div>
+            <div className="text-[11px] text-amber-300/90 font-medium">代表道侶：蘇凝霜</div>
             <p className="text-[11px] text-[#7b889d] leading-relaxed">
               核心加成：致命暴擊穿透 + 雙修修為吞吐。適合人間歷練開荒與仙盟爭霸挑戰強大守護神煞。
             </p>
@@ -177,7 +177,7 @@ export const CompanionCompendiumView: React.FC<CompanionCompendiumViewProps> = (
               <Sparkles className="w-3.5 h-3.5 text-purple-400" />
               <span>逍遙避劫流</span>
             </div>
-            <div className="text-[11px] text-amber-300/90 font-medium">代表道侶：銀月</div>
+            <div className="text-[11px] text-amber-300/90 font-medium">代表道侶：雪靈</div>
             <p className="text-[11px] text-[#7b889d] leading-relaxed">
               核心加成：天道雷劫免傷 + 高額閃避靈幕。衝擊大境界九重天劫時能保命免受雷罰反噬！
             </p>

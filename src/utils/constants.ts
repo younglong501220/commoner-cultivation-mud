@@ -83,23 +83,23 @@ export const DEFAULT_HEGEMONY_WEEKLY_HISTORY: import('../types/game').HegemonyDa
 export const INITIAL_COMPANIONS: Record<string, import('../types/game').Companion> = {
   cp_nangong: {
     id: 'cp_nangong',
-    name: "南宮婉",
-    title: "青元劍仙 · 縹緲仙子",
+    name: "蘇凝霜",
+    title: "青霄劍仙 · 縹緲仙子",
     element: "金 / 水雙相 · 冰魄劍胎",
     unlocked: true, // starter companion or encountered
     favor: 120,
     rateBonus: 18,
-    battleSkillName: "青元霜刃連攜斬",
-    battleSkillDesc: "召喚青元霜雪劍陣，對妖獸造成道友攻擊力 120% 的連攜天罡穿透傷害！",
+    battleSkillName: "凝霜劍刃連攜斬",
+    battleSkillDesc: "召喚青霄霜雪劍陣，對妖獸造成道友攻擊力 120% 的連攜天罡穿透傷害！",
     battleSkillEffect: 'damage',
     battleSkillValue: 120,
-    bio: "青元劍宗絕頂天驕，清冷如月，冰心玉骨，對凡人求仙之堅忍尤為動容。",
+    bio: "青霄劍宗絕頂天驕，清冷如月，冰心玉骨，對凡人求仙之堅忍尤為動容。",
     voiceLine: "「仙道茫茫，有君同行，風雪何懼。」",
     lastDualCultivateTime: 0,
     routeRecommendation: "【劍道攻伐破障流】：極致輸出與破甲穿透。雙修大幅加速修為吞吐，適合人間歷練橫掃高階妖獸與仙盟爭霸首選！",
     affixes: [
       { levelReq: 0, levelName: "泛泛之交", title: "【冰心劍引】", effect: "雙修基礎修為每跳 +18，基礎攻擊力永久 +25" },
-      { levelReq: 200, levelName: "莫逆之交", title: "【青元劍意】", effect: "歷練交鋒暴擊率額外 +5%，雙修時心魔滋生率 -30%" },
+      { levelReq: 200, levelName: "莫逆之交", title: "【青霄劍意】", effect: "歷練交鋒暴擊率額外 +5%，雙修時心魔滋生率 -30%" },
       { levelReq: 500, levelName: "心有靈犀", title: "【九天霜魄】", effect: "大境界天劫突破成功率 +6%，同行出戰攻擊力 +15%" },
       { levelReq: 800, levelName: "生死相許", title: "【玄牝合道誓約】", effect: "每日雙修修為收益翻倍！連攜神通穿透傷害暴增至 180%" }
     ]
@@ -152,7 +152,7 @@ export const INITIAL_COMPANIONS: Record<string, import('../types/game').Companio
   },
   cp_yinyue: {
     id: 'cp_yinyue',
-    name: "銀月",
+    name: "雪靈",
     title: "九尾天狐王族 · 靈狐仙姬",
     element: "幻 / 空相 · 上古天狐",
     unlocked: false,
@@ -189,7 +189,7 @@ export const ALLIANCE_TITLES = [
 export const DEFAULT_ALLIANCES = [
   {
     name: "縹緲仙盟",
-    desc: "青元正道巨擎，底蘊綿長，盟友同修天地玄氣，溫養靈脈。",
+    desc: "青霄正道巨擎，底蘊綿長，盟友同修天地玄氣，溫養靈脈。",
     specialty: "修為增幅 · 靈脈溫養",
     members: 42
   },
@@ -846,7 +846,7 @@ export const EQUIPMENT_LIST: EquipmentItem[] = [
   },
   {
     id: 'eq_qingzhu_sword',
-    name: "青竹蜂雲劍",
+    name: "碧竹流雲劍",
     slot: 'weapon',
     grade: '靈器',
     atkBonus: 160,
@@ -855,7 +855,7 @@ export const EQUIPMENT_LIST: EquipmentItem[] = [
     critBonus: 8,
     dodgeBonus: 3,
     specialEffect: "青蓮劍陣：攻擊時有機會引發劍氣共振",
-    description: "致敬太古劍仙韓立成名至寶，金雷竹所化，避邪神雷環繞。"
+    description: "太古劍仙成名至寶，紫雷竹所化，破魔天雷環繞。"
   },
   {
     id: 'eq_zhuxian_blade',
@@ -1075,7 +1075,7 @@ export const FORGE_RECIPES: ForgeRecipe[] = [
   },
   {
     id: 'for_qingzhu_sword',
-    name: "祭煉【青竹蜂雲劍】",
+    name: "祭煉【碧竹流雲劍】",
     targetEquipId: 'eq_qingzhu_sword',
     desc: "靈器神劍：攻擊+160，防禦+20，氣血+300，暴擊+8%",
     materials: [
@@ -1340,13 +1340,13 @@ export const ADVENTURE_RANDOM_EVENTS: AdventureEvent[] = [
   {
     id: 'event_meet_yinyue',
     title: '【紅塵奇遇】雪嶺救狐 · 天狐仙姬現身',
-    description: '茫茫雪嶺松風呼嘯，一隻通體晶瑩的雪白小狐狸倒臥在雪堆中。你取出真元靈露為其療傷。白狐周身驟然綻放萬道霞光，化作生有絨絨狐耳的絕美銀髮天狐仙姬，巧笑嫣然挽住你的手臂：「嘻嘻～恩公心善，銀月願常伴恩公雙修問道！」',
+    description: '茫茫雪嶺松風呼嘯，一隻通體晶瑩的雪白小狐狸倒臥在雪堆中。你取出真元靈露為其療傷。白狐周身驟然綻放萬道霞光，化作生有絨絨狐耳的絕美銀髮天狐仙姬，巧笑嫣然挽住你的手臂：「嘻嘻～恩公心善，雪靈願常伴恩公雙修問道！」',
     type: 'companion',
     choices: [
       {
         text: '結此曠世仙緣，納入識海同行 (結為道侶)',
         actionId: 'companion_yinyue_accept',
-        costDesc: '解鎖道侶【銀月】'
+        costDesc: '解鎖道侶【雪靈】'
       },
       {
         text: '人妖有別，婉言相拒',
