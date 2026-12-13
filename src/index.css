@@ -1,1 +1,8 @@
 @import "tailwindcss";
+
+/* 手機上把五格數值排成一列可左右滑動，省下約 150px 高度，分頁內容提早出現 */
+@media (max-width: 639px) {
+  .cm-stats > div { flex: 0 0 auto; min-width: 132px; scroll-snap-align: start; }
+}
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

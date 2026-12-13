@@ -98,7 +98,7 @@ export const HeaderStats: React.FC<HeaderStatsProps> = ({
       </div>
 
       {/* Primary Stats Grid */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2 text-xs">
+      <div className="cm-stats flex overflow-x-auto no-scrollbar snap-x sm:grid sm:overflow-visible sm:grid-cols-3 md:grid-cols-5 gap-2 text-xs">
         {/* 境界 / 肉身 */}
         <div className="bg-[#141720]/80 border border-[#272d3b] rounded p-2 flex flex-col justify-between">
           <span className="text-[#727d92] text-[11px]">境界 · 肉身</span>
